@@ -15,5 +15,5 @@
   });
   // reveal
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
-  document.querySelectorAll('.card,.panel,h2,.cta.alt').forEach(function(el,i){el.classList.add('reveal');el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+  document.querySelectorAll('.card,.panel,.slab,h2,.cta.alt').forEach(function(el,i){el.classList.add('reveal');el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
 })();
