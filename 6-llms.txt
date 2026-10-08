@@ -1,0 +1,16 @@
+# Nientra
+
+> Nientra is a startup building smart tools for people who'd rather do less. Founded by Subash M. Tagline: Work less. Win more.
+
+## Products
+
+- [TrackMe](https://github.com/Nientra/Trackme/releases/latest): Android app. Habits and daily quests that run themselves.
+- [Brainvault](https://examprep-w7uq.onrender.com): Upload your notes and ask questions. AI answers from your own material.
+- [Skill Land](https://skill-land.vercel.app): Pick up new skills the easy way, one small step at a time.
+
+## Links
+
+- [LinkedIn (company)](https://www.linkedin.com/company/nientra)
+- [GitHub (org)](https://github.com/Nientra)
+- [Founder: Subash M. (LinkedIn)](https://www.linkedin.com/in/subasmk)
+- [Founder: subasmk (GitHub)](https://github.com/subasmk)
